@@ -1,5 +1,25 @@
 ### Enigmatica 2: Expert Changelog
 
+## 1.93b
+
+### ✨ Improvements
+
+- Quest book overhaul [#2243](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/pull/2243) by ([lekutree](https://github.com/lekutree))
+  - New Applied Energistics 2 chapter
+  - New Progression chapter, covering ore generation, flight and Twilight Forest progression
+  - New quests: Seared Furnace, and an introduction to Gates explaining that they're guidelines, not hard requirements
+  - New icons for all chapters, and an updated quest book background
+  - Creative Tank is now the first quest in Bragging Rights
+  - Advanced Machine Casing, Rainbow Generator and Fusion Core now let you pick between 3 loot chests
+  - Empowerer now gives a higher-tier loot chest
+- Cleanroom Relauncher now checks for updates, to help when an older cached Cleanroom version is picked up
+
+### 🦟 Bugs Fixed
+
+- WAILA/Hwyla works on servers again, so it shows AE2 data (channels, online status, etc.) [#2239](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/issues/2239)
+
+---
+
 ## 1.93a
 
 Taking a backup before updating is recommended, as always.
