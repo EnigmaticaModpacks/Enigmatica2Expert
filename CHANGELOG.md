@@ -19,10 +19,14 @@ _Existing worlds: run `/bq_admin default load` after updating to get the new and
   - Improved Blast Furnace quest now also asks for the Hopper it needs, and rewards 16 Steel Ingots
   - More guidance on the Coke Oven, Thermoelectric Generator power output and preheaters
 - Cleanroom Relauncher now checks for updates, to help when an older cached Cleanroom version is picked up
+- Backups older than 14 days are now deleted automatically, and the existing 50 GB limit still applies [#2247](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/issues/2247)
+  - **This also deletes existing backups**: they are removed when the next backup completes, so copy any you want to keep out of the `backups` folder first
+  - To change this, edit `purge.days` (`0` disables it) in `config/AdvancedBackups.properties`. Set `path` in the same file to store backups elsewhere, such as on another drive
 
 ### 🦟 Bugs Fixed
 
 - WAILA/Hwyla works on servers again, so it shows AE2 data (channels, online status, etc.) [#2239](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/issues/2239)
+- Rock Crystal Ore can now be processed in the EnderIO SAG Mill, as intended in 1.93a. Starmetal Ore was used by mistake [#2248](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/issues/2248)
 
 ---
 
@@ -133,7 +137,7 @@ When loading an existing world, you'll get a warning that Extreme Reactors block
 - The Orbital Laser Drill is now much more effective at drilling certain rare metals and crystals (Including Rutile)
 - Decreased Slime/Magma island spawn rate by 50%, in an effort to decrease lag
 - Better JEI descriptions on several items, including Rutile Ore and Titanium Ingot
-- Rock Crystal can now be processed in the EnderIO SAG Mill for a chance at bonus Celestial Crystals
+- Rock Crystal Ore can now be processed in the EnderIO SAG Mill for a chance at bonus Celestial Crystals
 - Added Crystal Sword recipe: infuse a Diamond Sword in the Astral Sorcery Starlight Infuser
 
 ### 🦟 Bugs Fixed
