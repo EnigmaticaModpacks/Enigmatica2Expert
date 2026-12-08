@@ -2,6 +2,8 @@
 
 ## 1.93b
 
+_Existing worlds: run `/bq_admin default load` after updating to get the new and updated quests (on servers, an operator must run it)._
+
 ### ✨ Improvements
 
 - Quest book overhaul [#2243](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/pull/2243) by ([lekutree](https://github.com/lekutree))
