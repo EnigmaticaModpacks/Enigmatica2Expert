@@ -12,6 +12,10 @@
   - Creative Tank is now the first quest in Bragging Rights
   - Advanced Machine Casing, Rainbow Generator and Fusion Core now let you pick between 3 loot chests
   - Empowerer now gives a higher-tier loot chest
+- Immersive Engineering quest improvements [#2234](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/pull/2234) by ([megDreyer](https://github.com/megDreyer))
+  - New quests: More Thermoelectric Power, and Simple Mass Storage (Drawer Controller and drawers)
+  - Improved Blast Furnace quest now also asks for the Hopper it needs, and rewards 16 Steel Ingots
+  - More guidance on the Coke Oven, Thermoelectric Generator power output and preheaters
 - Cleanroom Relauncher now checks for updates, to help when an older cached Cleanroom version is picked up
 
 ### 🦟 Bugs Fixed

@@ -7855,7 +7855,7 @@
           "repeattime:3": -1,
           "issilent:1": 0,
           "autoclaim:1": 0,
-          "desc:8": "Welcome to Immersive Engineering! This mod primarily offers large multi-block machines and cool aesthetical things. This is a tier 1 tech mod.\n\n§4The speed and energy requirements of the machines have been heavily modified.§0\n\nThis chapter leads to Mekanism.",
+          "desc:8": "Welcome to Immersive Engineering! This mod primarily offers large multi-block machines and cool aesthetical things. This is a tier 1 tech mod.\n\nYou\u0027ll need a coke oven to progress further. The coal coke is used for making steel, and the creosote is needed for treated wood, which is used in many Immersive Engineering crafting recipes.\n\n§4The speed and energy requirements of the machines have been heavily modified.§0\n\nThis chapter leads to Mekanism.",
           "simultaneous:1": 0,
           "tasklogic:8": "AND",
           "globalshare:1": 0
@@ -8408,7 +8408,7 @@
           "repeattime:3": -1,
           "issilent:1": 0,
           "autoclaim:1": 0,
-          "desc:8": "A better way to make steel.",
+          "desc:8": "A better way to make steel. Supplying the preheaters with power will increase the smelting speed even further. Check the Engineer\u0027s Manual for more details.",
           "simultaneous:1": 0,
           "tasklogic:8": "AND",
           "globalshare:1": 0
@@ -8416,8 +8416,12 @@
       },
       "tasks:9": {
         "0:10": {
-          "index:3": 0,
+          "partialMatch:1": 1,
+          "autoConsume:1": 0,
           "groupDetect:1": 0,
+          "ignoreNBT:1": 0,
+          "index:3": 0,
+          "consume:1": 0,
           "requiredItems:9": {
             "0:10": {
               "id:8": "immersiveengineering:stone_decoration",
@@ -8430,30 +8434,41 @@
               "Count:3": 2,
               "Damage:2": 0,
               "OreDict:8": ""
+            },
+            "2:10": {
+              "id:8": "minecraft:hopper",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
             }
           },
-          "partialMatch:1": 1,
-          "consume:1": 0,
-          "autoConsume:1": 0,
-          "taskID:8": "bq_standard:retrieval",
-          "ignoreNBT:1": 0
+          "taskID:8": "bq_standard:retrieval"
         }
       },
       "rewards:9": {
         "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
           "rewards:9": {
             "0:10": {
-              "id:8": "bq_standard:loot_chest",
-              "Count:3": 1,
-              "Damage:2": 101,
+              "id:8": "thermalfoundation:material",
+              "Count:3": 16,
+              "Damage:2": 160,
+              "OreDict:8": ""
+            },
+            "1:10": {
               "ForgeCaps:10": {
                 "astralsorcery:cap_item_amulet_holder:10": {}
               },
+              "id:8": "bq_standard:loot_chest",
+              "Count:3": 1,
+              "tag:10": {
+                "hideLootInfo:1": 1
+              },
+              "Damage:2": 101,
               "OreDict:8": ""
             }
-          },
-          "rewardID:8": "bq_standard:item",
-          "index:3": 0
+          }
         }
       },
       "preRequisites:11": [
@@ -22359,7 +22374,7 @@
           "repeattime:3": -1,
           "issilent:1": 0,
           "autoclaim:1": 0,
-          "desc:8": "The Thermoelectric Generator passively produces power, when a hot and a cold block is adjacent to it, on opposite sides. You can use up to 3 hot and 3 cold blocks per Thermoelectric Generator, and it will increase the power generated threefold.\n\nCheck the Engineer\u0027s Manual to see which blocks are valid.",
+          "desc:8": "The Thermoelectric Generator passively produces power, when a hot and a cold block is adjacent to it, on opposite sides. You can use up to 3 hot and 3 cold blocks per Thermoelectric Generator, and it will increase the power generated threefold.\n\nCheck the Engineer\u0027s Manual to see which blocks are valid.\n\nOne bucket of lava and one of water generates 31 RF/t\nOne uranium block and one packed ice generates 42 RF/t",
           "simultaneous:1": 0,
           "tasklogic:8": "AND",
           "globalshare:1": 0
@@ -55534,6 +55549,161 @@
         741
       ],
       "questID:3": 742
+    },
+    "743:10": {
+      "questID:3": 743,
+      "preRequisites:11": [
+        294
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "issilent:1": 0,
+          "snd_complete:8": "minecraft:entity.player.levelup",
+          "lockedprogress:1": 0,
+          "tasklogic:8": "AND",
+          "repeattime:3": -1,
+          "visibility:8": "NORMAL",
+          "simultaneous:1": 0,
+          "icon:10": {
+            "id:8": "immersiveengineering:metal_device1",
+            "Count:3": 1,
+            "Damage:2": 3,
+            "OreDict:8": ""
+          },
+          "globalshare:1": 0,
+          "questlogic:8": "AND",
+          "snd_update:8": "minecraft:entity.player.levelup",
+          "autoclaim:1": 0,
+          "repeat_relative:1": 1,
+          "ismain:1": 0,
+          "name:8": "More Thermoelectric Power",
+          "desc:8": "Craft 4 more Thermoelectric Generators for a stable source of power, and you\u0027ll get some packed ice in return."
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "partialMatch:1": 1,
+          "autoConsume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 0,
+          "index:3": 0,
+          "consume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "immersiveengineering:metal_device1",
+              "Count:3": 4,
+              "Damage:2": 3,
+              "OreDict:8": ""
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "minecraft:packed_ice",
+              "Count:3": 8,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "ForgeCaps:10": {
+                "astralsorcery:cap_item_amulet_holder:10": {}
+              },
+              "id:8": "bq_standard:loot_chest",
+              "Count:3": 1,
+              "tag:10": {
+                "hideLootInfo:1": 1
+              },
+              "Damage:2": 101,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
+    },
+    "744:10": {
+      "questID:3": 744,
+      "preRequisites:11": [
+        295
+      ],
+      "properties:10": {
+        "betterquesting:10": {
+          "issilent:1": 0,
+          "snd_complete:8": "minecraft:entity.player.levelup",
+          "lockedprogress:1": 0,
+          "tasklogic:8": "AND",
+          "repeattime:3": -1,
+          "visibility:8": "NORMAL",
+          "simultaneous:1": 0,
+          "icon:10": {
+            "id:8": "storagedrawers:controller",
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": ""
+          },
+          "globalshare:1": 0,
+          "questlogic:8": "AND",
+          "snd_update:8": "minecraft:entity.player.levelup",
+          "autoclaim:1": 0,
+          "repeat_relative:1": 1,
+          "ismain:1": 0,
+          "name:8": "Simple Mass Storage",
+          "desc:8": "Now that you have Redstone Engineering Blocks, you can craft a Drawer Controller. This will connect to a bank of adjacent drawers. It allows you to deposit into every connected drawer at once. Very useful for mining or storing mob drops. \n\nCraft a Drawer Controller, connect it to some drawers, and you now have a simple way to store all that cobblestone and raw ore. The quest will accept any type of drawer, as long as you have 8.\n\nThe compacting drawer will automatically compress everything you put in, turning ingots into blocks and vice versa. It will also make compressed cobblestone, handy for pistons and furnaces!"
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "partialMatch:1": 1,
+          "autoConsume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "consume:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "id:8": "storagedrawers:controller",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "storagedrawers:basicdrawers",
+              "Count:3": 8,
+              "tag:10": {
+                "material:8": "oak"
+              },
+              "Damage:2": 32767,
+              "OreDict:8": ""
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      },
+      "rewards:9": {
+        "0:10": {
+          "rewardID:8": "bq_standard:item",
+          "index:3": 0,
+          "rewards:9": {
+            "0:10": {
+              "id:8": "storagedrawers:compdrawers",
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            },
+            "1:10": {
+              "id:8": "storagedrawers:upgrade_storage",
+              "Count:3": 2,
+              "Damage:2": 0,
+              "OreDict:8": ""
+            }
+          }
+        }
+      }
     }
   },
   "questLines:9": {
@@ -56341,8 +56511,8 @@
         "18:10": {
           "sizeX:3": 24,
           "sizeY:3": 24,
-          "x:3": -96,
-          "y:3": 104,
+          "x:3": -136,
+          "y:3": 136,
           "id:3": 305
         },
         "19:10": {
@@ -56372,6 +56542,20 @@
           "x:3": -136,
           "y:3": 104,
           "id:3": 317
+        },
+        "23:10": {
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": -96,
+          "y:3": 136,
+          "id:3": 743
+        },
+        "24:10": {
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 64,
+          "y:3": 8,
+          "id:3": 744
         }
       },
       "lineID:3": 3,
