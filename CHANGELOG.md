@@ -1,6 +1,6 @@
 ### Enigmatica 2: Expert Changelog
 
-## 1.93b
+## 1.94
 
 _Existing worlds: run `/bq_admin default load` after updating to get the new and updated quests (on servers, an operator must run it)._
 
