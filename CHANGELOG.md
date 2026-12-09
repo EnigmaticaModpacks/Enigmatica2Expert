@@ -1,5 +1,35 @@
 ### Enigmatica 2: Expert Changelog
 
+## 1.94
+
+_Existing worlds: run `/bq_admin default load` after updating to get the new and updated quests (on servers, an operator must run it)._
+
+### ✨ Improvements
+
+- Quest book overhaul [#2243](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/pull/2243) by ([lekutree](https://github.com/lekutree))
+  - New Applied Energistics 2 chapter
+  - New Progression chapter, covering ore generation, flight and Twilight Forest progression
+  - New quests: Seared Furnace, and an introduction to Gates explaining that they're guidelines, not hard requirements
+  - New icons for all chapters, and an updated quest book background
+  - Creative Tank is now the first quest in Bragging Rights
+  - Advanced Machine Casing, Rainbow Generator and Fusion Core now let you pick between 3 loot chests
+  - Empowerer now gives a higher-tier loot chest
+- Immersive Engineering quest improvements [#2234](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/pull/2234) by ([megDreyer](https://github.com/megDreyer))
+  - New quests: More Thermoelectric Power, and Simple Mass Storage (Drawer Controller and drawers)
+  - Improved Blast Furnace quest now also asks for the Hopper it needs, and rewards 16 Steel Ingots
+  - More guidance on the Coke Oven, Thermoelectric Generator power output and preheaters
+- Cleanroom Relauncher now checks for updates, to help when an older cached Cleanroom version is picked up
+- Backups older than 14 days are now deleted automatically, and the existing 50 GB limit still applies [#2247](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/issues/2247)
+  - **This also deletes existing backups**: they are removed when the next backup completes, so copy any you want to keep out of the `backups` folder first
+  - To change this, edit `purge.days` (`0` disables it) in `config/AdvancedBackups.properties`. Set `path` in the same file to store backups elsewhere, such as on another drive
+
+### 🦟 Bugs Fixed
+
+- WAILA/Hwyla works on servers again, so it shows AE2 data (channels, online status, etc.) [#2239](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/issues/2239)
+- Rock Crystal Ore can now be processed in the EnderIO SAG Mill, as intended in 1.93a. Starmetal Ore was used by mistake [#2248](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/issues/2248)
+
+---
+
 ## 1.93a
 
 Taking a backup before updating is recommended, as always.
