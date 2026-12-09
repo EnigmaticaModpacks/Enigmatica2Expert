@@ -344,11 +344,9 @@ function Update-FileLinkInServerFiles {
         [int]$ClientFileReturnId
     )
     if ($clientFileReturnId) {
-        $clientFileIdString = $clientFileReturnId.toString()
-        $idPart1 = $clientFileIdString.Substring(0, 4)
-        $idPart1 = Remove-LeadingZero -text $idPart1
-        $idPart2 = $clientFileIdString.Substring(4, $clientFileIdString.length - 4)
-        $idPart2 = Remove-LeadingZero -text $idPart2
+        # CDN path is /files/{id / 1000}/{id % 1000}/
+        $idPart1 = [math]::Floor($clientFileReturnId / 1000)
+        $idPart2 = $clientFileReturnId % 1000
         # CurseForge replaces whitespace in filenames with + in their CDN urls
         $sanitizedClientZipName = $CLIENT_ZIP_NAME.Replace(" ", "+")
         $curseForgeCdnUrl = "https://edge.forgecdn.net/files/$idPart1/$idPart2/$sanitizedClientZipName.zip"        
