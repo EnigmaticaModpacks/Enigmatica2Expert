@@ -1,4 +1,4 @@
-## Enigmatica2Expert - 1.93a
+## Enigmatica2Expert - 1.94
 
   * [ActuallyAdditions-1.12.2-r152.jar](https://www.curseforge.com/minecraft/mc-mods/actually-additions/files/3117927) (by [Ellpeck](https://www.curseforge.com/members/Ellpeck/projects))
   * [ActuallyBaubles-1.12-1.1.jar](https://www.curseforge.com/minecraft/mc-mods/actually-baubles/files/2459131) (by [Jacky](https://www.curseforge.com/members/Jacky/projects))
@@ -54,7 +54,7 @@
   * [ClayBucket-1.12-1.1.jar](https://www.curseforge.com/minecraft/mc-mods/clay-bucket/files/2463480) (by [abecderic](https://www.curseforge.com/members/abecderic/projects))
   * [!cleanroom-relauncher-1.1.4.jar](https://www.curseforge.com/minecraft/mc-mods/cleanroom-relauncher/files/8839582) (by [CleanroomMC](https://www.curseforge.com/members/CleanroomMC/projects))
   * [Clumps-3.1.2.jar](https://www.curseforge.com/minecraft/mc-mods/clumps/files/2666198) (by [Jaredlll08](https://www.curseforge.com/members/Jaredlll08/projects))
-  * [codechickenlib-3.3.8-universal.jar](https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-cre/files/8553938) (by [kappa_maintainer](https://www.curseforge.com/members/kappa_maintainer/projects))
+  * [codechickenlib-3.3.8-universal.jar](https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-cre/files/8553938) (by [CleanroomMC](https://www.curseforge.com/members/CleanroomMC/projects))
   * [CoFHCore-1.12.2-4.6.6.1-universal.jar](https://www.curseforge.com/minecraft/mc-mods/cofh-core/files/2920433) (by [TeamCoFH](https://www.curseforge.com/members/TeamCoFH/projects))
   * [CoFHWorld-1.12.2-1.4.0.1-universal.jar](https://www.curseforge.com/minecraft/mc-mods/cofh-world/files/2920434) (by [TeamCoFH](https://www.curseforge.com/members/TeamCoFH/projects))
   * [colytra-1.12.2-1.2.0.4.jar](https://www.curseforge.com/minecraft/mc-mods/colytra/files/2828877) (by [TheIllusiveC4](https://www.curseforge.com/members/TheIllusiveC4/projects))
@@ -113,7 +113,7 @@
   * [framedcompactdrawers-1.2.7.jar](https://www.curseforge.com/minecraft/mc-mods/framed-compacting-drawers/files/3015136) (by [Eutro](https://www.curseforge.com/members/Eutro/projects))
   * [FTBLib-5.4.7.2.jar](https://www.curseforge.com/minecraft/mc-mods/ftb-library-legacy-forge/files/2985811) (by [FTB](https://www.curseforge.com/members/FTB/projects))
   * [FTBUtilities-5.4.1.131.jar](https://www.curseforge.com/minecraft/mc-mods/ftb-utilities-forge/files/3157548) (by [FTB](https://www.curseforge.com/members/FTB/projects))
-  * [+Fugue-0.23.7.jar](https://www.curseforge.com/minecraft/mc-mods/fugue/files/8403977) (by [kappa_maintainer](https://www.curseforge.com/members/kappa_maintainer/projects))
+  * [+Fugue-0.23.7.jar](https://www.curseforge.com/minecraft/mc-mods/fugue/files/8403977) (by [CleanroomMC](https://www.curseforge.com/members/CleanroomMC/projects))
   * [EnderIO-conduits-mekanism-1.12.2-5.3.72.jar](https://www.curseforge.com/minecraft/mc-mods/gas-conduits/files/4674242) (by [pupnewfster](https://www.curseforge.com/members/pupnewfster/projects))
   * [gendustry-1.6.5.8-mc1.12.2.jar](https://www.curseforge.com/minecraft/mc-mods/gendustry/files/2516215) (by [bdew](https://www.curseforge.com/members/bdew/projects))
   * [gendustryjei-1.0.2.jar](https://www.curseforge.com/minecraft/mc-mods/gendustry-jei-addon/files/2609434) (by [ninjabrain1](https://www.curseforge.com/members/ninjabrain1/projects))
