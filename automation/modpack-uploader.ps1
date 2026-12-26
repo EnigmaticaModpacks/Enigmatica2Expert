@@ -1,4 +1,10 @@
-﻿[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+﻿# To retry only a failed server upload, without uploading the client again:
+#   ./modpack-uploader.ps1 -RetryServerUploadForClientId <client file id>
+param(
+    [int]$RetryServerUploadForClientId
+)
+
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
 $manifest = "manifest.json"
 $minecraftInstanceFile = "minecraftinstance.json"
@@ -635,6 +641,15 @@ Test-ForDependencies
 
 . "$PSScriptRoot/$secretsFile"
 Validate-SecretsFile
+
+if ($RetryServerUploadForClientId) {
+    if (-not (Test-Path "$SERVER_ZIP_NAME.zip")) {
+        throw "$SERVER_ZIP_NAME.zip not found, nothing to retry."
+    }
+    Push-ServerFiles -clientFileReturnId $RetryServerUploadForClientId
+    Set-Location $startLocation
+    return
+}
 
 Remove-ThirdPartyModsFromInstance
 New-ClientFiles
