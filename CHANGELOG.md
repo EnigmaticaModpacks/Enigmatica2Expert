@@ -1,6 +1,6 @@
 ### Enigmatica 2: Expert Changelog
 
-## 1.94
+## 1.94a
 
 _Existing worlds: run `/bq_admin default load` after updating to get the new and updated quests (on servers, an operator must run it)._
 
@@ -27,6 +27,7 @@ _Existing worlds: run `/bq_admin default load` after updating to get the new and
 
 - WAILA/Hwyla works on servers again, so it shows AE2 data (channels, online status, etc.) [#2239](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/issues/2239)
 - Rock Crystal Ore can now be processed in the EnderIO SAG Mill, as intended in 1.93a. Starmetal Ore was used by mistake [#2248](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/issues/2248)
+- New installs no longer start with the master volume at 0 and the frame rate capped at 30 FPS [#2250](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/pull/2250) by ([HeatherComputer](https://github.com/HeatherComputer))
 
 ---
 
