@@ -1,5 +1,14 @@
 ### Enigmatica 2: Expert Changelog
 
+## 1.94b
+
+### 🦟 Bugs Fixed
+
+- Fixed a crash at every start after clicking "Update Now" in the Cleanroom Relauncher window [#2252](https://github.com/EnigmaticaModpacks/Enigmatica2Expert/issues/2252)
+  - Cleanroom Relauncher is updated to 1.4.0, and no longer checks for updates, so the pack stays on the Cleanroom version it's made for
+
+---
+
 ## 1.94a
 
 _Existing worlds: run `/bq_admin default load` after updating to get the new and updated quests (on servers, an operator must run it)._
